@@ -2,10 +2,10 @@
 title: "What Is Software Testing?"
 sidebar_label: "01 What Is Software Testing?"
 description: "Testing is not about executing test cases — it's how a team answers whether a product will actually work for its users. The foundational definitions everything else in this path builds on."
-keywords: ["what is software testing", "testing vs checking", "testing fundamentals", "risk-based thinking"]
+keywords: ["what is software testing", "testing vs checking", "testing fundamentals", "risk-based thinking", "component testing", "unit testing"]
 difficulty: "beginner"
 time_to_read: "9 min"
-last_reviewed: "2026-08-03"
+last_reviewed: "2026-11-15"
 ---
 
 # What Is Software Testing?
@@ -72,7 +72,7 @@ Testing happens at different levels:
 
 | Level | Who Does It | Scope | Example |
 |-------|----------|-------|---------|
-| **Unit Testing** | Developers | Individual functions, classes | Does the password-validation function reject passwords under 8 characters? |
+| **Component Testing (Unit Testing)** | Developers | Individual functions, classes | Does the password-validation function reject passwords under 8 characters? |
 | **Integration Testing** | QA Engineers / Developers | Multiple components working together | Does the authentication service correctly update the user database when login succeeds? |
 | **System Testing** | QA Engineers | The entire product end-to-end | Can a user complete the checkout flow from login to payment confirmation? |
 | **User Acceptance Testing (UAT)** | Business stakeholders / QA | Real-world scenarios from actual business workflows | When an accountant reconciles transactions in our accounting software, do the reports match their manual calculations? |
@@ -84,8 +84,8 @@ All of these are testing. All of them serve the same purpose: **Does this work f
 %% VIS-003 — Testing Levels Hierarchy
 flowchart TD
     accTitle: Testing Levels Hierarchy
-    accDescr: Testing happens at five levels, from unit testing by developers, through integration and system testing by QA, to user acceptance testing and production testing.
-    A[Unit Testing<br/>Developers] --> B[Integration Testing<br/>QA / Developers]
+    accDescr: Testing happens at five levels, from component (unit) testing by developers, through integration and system testing by QA, to user acceptance testing and production testing.
+    A[Component Testing<br/>Unit Testing<br/>Developers] --> B[Integration Testing<br/>QA / Developers]
     B --> C[System Testing<br/>QA Engineers]
     C --> D[User Acceptance Testing<br/>Business / QA]
     D --> E[Production Testing<br/>QA / DevOps]
