@@ -29,6 +29,10 @@ jobs:
         run: npm ci
       - name: Build site
         run: npm run build
+      # The site now lives at https://tutorialsbookmarks.com. GitHub Pages keeps every old URL working
+      # by redirecting each page to the same page there (canonical + instant redirect).
+      - name: Redirect GitHub Pages to tutorialsbookmarks.com
+        run: node scripts/redirect-to-domain.mjs build https://tutorialsbookmarks.com /testatlas
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site artifact
