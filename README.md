@@ -84,7 +84,7 @@ The `projects/` area will model realistic domains such as banking, healthcare, e
 Choose how you'd like to use TestAtlas.
 
 > 🌐 **Live Documentation**
-> **https://tutorialsbookmarks.com/**
+> **https://ghanendra-sdet.github.io/testatlas/**
 
 or
 
