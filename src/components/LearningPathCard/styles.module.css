@@ -46,6 +46,10 @@
   color: #c95c5c;
 }
 
+[data-theme='dark'] .diffAdvanced {
+  color: #f08a8a;
+}
+
 .modulesCount {
   font-size: 0.8rem;
   font-weight: 600;

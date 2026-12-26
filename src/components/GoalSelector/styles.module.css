@@ -68,6 +68,12 @@
   color: #fff;
 }
 
+/* Dark theme: white on the light teal primary is only 2.4:1; use dark text (WCAG AA) */
+[data-theme='dark'] .activeGoalBtn,
+[data-theme='dark'] .activeGoalBtn:hover {
+  color: #04282c;
+}
+
 .recommendationCard {
   display: flex;
   flex-direction: column;
